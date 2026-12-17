@@ -1,0 +1,14 @@
+[
+  {"bank_code": "102", "name": "中国工商银行", "abbr": "ICBC", "head_cnaps": "102100099996", "swift": "ICBKCNBJ"},
+  {"bank_code": "103", "name": "中国农业银行", "abbr": "ABC", "head_cnaps": "103100000026", "swift": "ABOCCNBJ"},
+  {"bank_code": "104", "name": "中国银行", "abbr": "BOC", "head_cnaps": "104100000004", "swift": "BKCHCNBJ"},
+  {"bank_code": "105", "name": "中国建设银行", "abbr": "CCB", "head_cnaps": "105100000017", "swift": "PCBCCNBJ"},
+  {"bank_code": "301", "name": "交通银行", "abbr": "BOCOM", "head_cnaps": "301290000007", "swift": "COMMCNSH"},
+  {"bank_code": "403", "name": "中国邮政储蓄银行", "abbr": "PSBC", "head_cnaps": "403100000004", "swift": "PSBCCNBJ"},
+  {"bank_code": "308", "name": "招商银行", "abbr": "CMB", "head_cnaps": "308584000013", "swift": "CMBCCNBS"},
+  {"bank_code": "302", "name": "中信银行", "abbr": "CITIC", "head_cnaps": "302100011000", "swift": "CIBKCNBJ"},
+  {"bank_code": "303", "name": "中国光大银行", "abbr": "CEB", "head_cnaps": "303100000006", "swift": "EVERCNBJ"},
+  {"bank_code": "305", "name": "中国民生银行", "abbr": "CMBC", "head_cnaps": "305100000013", "swift": "MSBCCNBJ"},
+  {"bank_code": "309", "name": "兴业银行", "abbr": "CIB", "head_cnaps": "309391000011", "swift": "FJIBCNBA"},
+  {"bank_code": "310", "name": "上海浦东发展银行", "abbr": "SPDB", "head_cnaps": "310290000013", "swift": "SPDBCNSH"}
+]
